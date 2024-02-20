@@ -1,6 +1,6 @@
 # Overview
  
- [Quick start](Home)	 
+ [About](Home)	 
 
  [User Personas](User-Personas)	
 
