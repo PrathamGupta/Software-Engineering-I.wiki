@@ -45,9 +45,9 @@ other users through likes, comments, and shares.
 
 ### Name
 
-**CineVerse**
+*CineVerse*
 
-***“**Connect Discuss Discover”*
+*“Connect Discuss Discover”*
 
 ### Description
 
