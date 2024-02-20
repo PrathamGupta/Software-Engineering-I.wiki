@@ -1,7 +1,5 @@
 # Welcome to the CineVerse wiki!
 
-## Detailed Team Project Proposal 
-
 A social media platform for movie lovers where users can create and
 share posts about movies and shows, connect with friends, and engage in
 discussions. It features core functionalities like profile creation,
