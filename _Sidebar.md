@@ -4,7 +4,7 @@
  [Features](Features)	
 
 # Design Diagrams	
- [Use Case Diagram](Use Case Diagram)
+ [Use Case Diagram](Use-Case-Diagram)
 
- [Sequence Diagram](Sequence Diagrams)
+ [Sequence Diagram](Sequence-Diagrams)
 
