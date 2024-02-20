@@ -1,6 +1,8 @@
 # Overview
 ### [Quick start](Home)	 
 
+ [User Personas](User-Personas)	
+
  [Features](Features)	
 
 # Design Diagrams	
