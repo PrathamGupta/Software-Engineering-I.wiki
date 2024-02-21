@@ -11,6 +11,7 @@ other users through likes, comments, and shares.
 - [Project Summary](Home)
 - [User Personas](User-Personas)
 - [Features](Features)
+- [Design Discussions](Design-Discussion)
 - [Use Case Diagram](Use-Case-Diagram)
 - [Sequence Diagrams](Sequence-Diagrams)
 
