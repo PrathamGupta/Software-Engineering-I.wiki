@@ -6,7 +6,7 @@ discussions. It features core functionalities like profile creation,
 posting and discussions, a movie-focused feed, and interacting with
 other users through likes, comments, and shares.
 
-[User Diagram](Use-Case-Diagrams)
+[User Diagram](Use-Case-Diagram)
 
 ## Project Summary 
 
