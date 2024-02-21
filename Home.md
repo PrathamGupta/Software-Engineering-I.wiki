@@ -8,7 +8,7 @@ other users through likes, comments, and shares.
 
 ## Quick Actions
 
-- [Project Summary]
+- [Project Summary](Home)
 - [User Personas](User-Personas)
 - [Features](Features)
 - [Use Case Diagram](Use-Case-Diagram)
